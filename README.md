@@ -1,6 +1,6 @@
 # Knappenprüfung – Updates
 
-Dieses Repo enthält nur die aktuelle Spieldatei des Lernspiels **Knappenprüfung**
+Dieses Repo enthält nur die aktuelle Spieldatei des Lernspiels **Pekket Trejser** (früher Knappenprüfung)
 (`Knappenpruefung.pck`) und `version.json`. Das Spiel (ab v0.28) liest beide über
 `raw.githubusercontent.com`, lädt bei einer neueren Version nur die `.pck`
 (unter 1 MB) und startet sich damit neu.
