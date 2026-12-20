@@ -1,8 +1,8 @@
 {
- "version": "0.30",
+ "version": "0.31",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 819952,
- "sha256": "a4ec6b1000e8faa949cbd8477f9e056d0961997014b99b733ce982edc73f1d06",
- "neu": "Maus in Menüs, Türpfeile, Karte (Taste K)"
+ "groesse": 859384,
+ "sha256": "7e4cf764c17b7ad70e2351312714b5e905791879121485539d30dda526a29925",
+ "neu": "Pixelfiguren, schönere Texturen, Neuigkeiten im Titelmenü"
 }
