@@ -1,12 +1,12 @@
 {
- "version": "0.42",
+ "version": "0.43",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1441316,
- "sha256": "2f78299fcbb708912f576ff07c1e54778be36c1c2b51eb5eaa8b818d5274a0e4",
- "neu": "Vier feste Anfangshelden mit eigener Klasse und eigenem Aussehen, neue Fähigkeiten für alle Klassen",
+ "groesse": 1448132,
+ "sha256": "9bfcf31f89b7607b4bac3fa693f4bfa09adb345b5866d040c5ec65a16c16c7ce",
+ "neu": "Hohe Häuser mit Obergeschossen, Durchsicht hinter Häusern, große Zelte",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.42",
- "apk_groesse": 27727807,
- "apk_neu": "Vier feste Anfangshelden mit eigener Klasse und eigenem Aussehen, neue Fähigkeiten für alle Klassen"
+ "apk_version": "0.43",
+ "apk_groesse": 27731903,
+ "apk_neu": "Hohe Häuser mit Obergeschossen, Durchsicht hinter Häusern, große Zelte"
 }
