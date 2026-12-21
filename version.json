@@ -1,15 +1,20 @@
 {
- "version": "0.52",
+ "version": "0.53",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 6584440,
- "sha256": "278e42d02ba4a65bf5faab3e62eed5f191c60a02cef7f9838493712df8531bd9",
- "neu": "Musik kommt jetzt per Update (auf Geräten mit privater Fassung ab 0.52), neue Figuren vom Marktplatz.",
+ "groesse": 6564968,
+ "sha256": "fced2fb18020a705ab5fc7ea93345c7bc179c64e8f4d60436eafdda672cce048",
+ "neu": "Mehr Musik: Portheim, Kesselbach, Arena, Blockchain, Voltheim, Glasreich, Feste; Titelmusik; Gute-Nacht-Lied; neue Figuren.",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.52",
- "apk_groesse": 32765447,
- "apk_neu": "Musik kommt jetzt per Update (auf Geräten mit privater Fassung ab 0.52), neue Figuren vom Marktplatz.",
+ "apk_version": "0.53",
+ "apk_groesse": 32745554,
+ "apk_neu": "Mehr Musik: Portheim, Kesselbach, Arena, Blockchain, Voltheim, Glasreich, Feste; Titelmusik; Gute-Nacht-Lied; neue Figuren.",
  "musik": [
+  {
+   "name": "ahead_on_our_way",
+   "groesse": 2931486,
+   "sha256": "1320bf17058e6277dc438d0c93f5f4a47b6dbb752c83f7e1ec6b693091e6c294"
+  },
   {
    "name": "barret",
    "groesse": 2708887,
@@ -31,9 +36,19 @@
    "sha256": "d94de1d6882a4cc859b14690a912c48e220b1d50770d82ef5839e3ee05b40215"
   },
   {
+   "name": "feste",
+   "groesse": 2623795,
+   "sha256": "e9f529eadfe2d21a5066edba7dee62a390d4efd3864e8a2f169d5d637e157964"
+  },
+  {
    "name": "fighting",
    "groesse": 2191463,
    "sha256": "354fb3cecf812efc700818b99308fba16c6dd80d316a0a7da70d8f511834983c"
+  },
+  {
+   "name": "gute_nacht",
+   "groesse": 149058,
+   "sha256": "a035cd61bda52a00ed94b1ff6ea7cec12558a5a846d3b4e4b7563f15837c8ca9"
   },
   {
    "name": "jenova",
@@ -46,6 +61,11 @@
    "sha256": "372cedabc8867020f371782a144087e3a0db9948e8a980da90ed50559df506c7"
   },
   {
+   "name": "mining_town",
+   "groesse": 2386823,
+   "sha256": "499266bf87c291f0a7b37cbd61b30ca938aa5ad9e2e5d59cc6dc127efc0dd622"
+  },
+  {
    "name": "oppressed_people",
    "groesse": 2121056,
    "sha256": "23177886201a876be9f69b1da8d2bf2a086a68a1481dbbe5685e1503f0546200"
@@ -54,6 +74,11 @@
    "name": "rotting_pizza",
    "groesse": 3213214,
    "sha256": "4dbc1d6bb5addfe7791dfb024419f4203d06a707ac8e8ed1c55148a0b4afbf8d"
+  },
+  {
+   "name": "shinra",
+   "groesse": 3238198,
+   "sha256": "0ba80e12cc2244abaaed8d6b7aaa2659cec18c2aa0a0fdf6adc2845b82b57865"
   },
   {
    "name": "tifa",
