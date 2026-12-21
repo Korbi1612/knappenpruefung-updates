@@ -1,12 +1,12 @@
 {
- "version": "0.41",
+ "version": "0.42",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1427924,
- "sha256": "ed0121e845334a35bb6790ce6de7fd2cb27ac59ffcb4ba0cbfac1dd7e4976b43",
- "neu": "Knappenlager in der offenen Welt, leuchtende Wegsteine (Schnellreise), neue Leute und Truhen in der Netzmark",
+ "groesse": 1441316,
+ "sha256": "2f78299fcbb708912f576ff07c1e54778be36c1c2b51eb5eaa8b818d5274a0e4",
+ "neu": "Vier feste Anfangshelden mit eigener Klasse und eigenem Aussehen, neue Fähigkeiten für alle Klassen",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.41",
- "apk_groesse": 27715519,
- "apk_neu": "Knappenlager in der offenen Welt, leuchtende Wegsteine (Schnellreise), neue Leute und Truhen in der Netzmark"
+ "apk_version": "0.42",
+ "apk_groesse": 27727807,
+ "apk_neu": "Vier feste Anfangshelden mit eigener Klasse und eigenem Aussehen, neue Fähigkeiten für alle Klassen"
 }
