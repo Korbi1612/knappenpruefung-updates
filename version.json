@@ -1,12 +1,12 @@
 {
- "version": "0.44",
+ "version": "0.45",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1463204,
- "sha256": "061ba2ba22b4ddad893a6b35e2de4b844e3ba764171bcb348f16012f0257fa8a",
- "neu": "Die Südmark: größere Weltkarte, vier neue Orte (Kesselbach, Leuchtturm, Ordensruine, Steinkreis)",
+ "groesse": 1496724,
+ "sha256": "c659b76cb9e052ccd1d300cf68b710c8cca7a795638c0fc16f1acfc6cafebcce",
+ "neu": "Subnetting-Arena in der Südmark: vier Ligen bei Arenameister Jonas, Blitzrunde, IPv6/VLSM/Supernetting-Aufgaben, 22 neue Erfolge",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.44",
- "apk_groesse": 27748287,
- "apk_neu": "Die Südmark: größere Weltkarte, vier neue Orte (Kesselbach, Leuchtturm, Ordensruine, Steinkreis)"
+ "apk_version": "0.45",
+ "apk_groesse": 27781055,
+ "apk_neu": "Subnetting-Arena in der Südmark: vier Ligen bei Arenameister Jonas, Blitzrunde, IPv6/VLSM/Supernetting-Aufgaben, 22 neue Erfolge"
 }
