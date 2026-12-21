@@ -1,12 +1,12 @@
 {
- "version": "0.49",
+ "version": "0.50",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1697580,
- "sha256": "a0d4fa69c1c8d461df467da3fbda5c70c33e2d185b1868aeafb247a1397c2068",
- "neu": "Finale: Die Feste des Vergessens – vier Siegelsteine, Endkampf gegen Morvaine, Abspann, 4 neue Erfolge.",
+ "groesse": 6574720,
+ "sha256": "1f790abfead25a8f3a838d8badf47642f999bbcf0ea8054e8489f08b81b9535f",
+ "neu": "Schneller laden: Start und Kartenwechsel viel kürzer (fertig gemalte Bilder liegen bei); eigene Sprites möglich.",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.49",
- "apk_groesse": 27928657,
- "apk_neu": "Finale: Die Feste des Vergessens – vier Siegelsteine, Endkampf gegen Morvaine, Abspann, 4 neue Erfolge."
+ "apk_version": "0.50",
+ "apk_groesse": 32776441,
+ "apk_neu": "Schneller laden: Start und Kartenwechsel viel kürzer (fertig gemalte Bilder liegen bei); eigene Sprites möglich."
 }
