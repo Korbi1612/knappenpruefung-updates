@@ -1,12 +1,12 @@
 {
- "version": "0.46",
+ "version": "0.47",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1505060,
- "sha256": "783fa31a2605adfbc9e3930d661f3725d2cf7d0dbbf421f26723027b35e9d8e6",
- "neu": "Tagesauftrag: Tagesbotin Tilda in Portheim und im Knappenlager, 10 Aufgaben am Tag, Serie mit Belohnungen, Tagessegen +25 % Erfahrung, 6 neue Erfolge",
+ "groesse": 1583040,
+ "sha256": "4932a15cd8319020fb98007e6795b3e537290d8458fda205a5d5c620fa83de02",
+ "neu": "Das Kernland: Linux-Lehrer in Wurzelheim, Dämonenschacht mit dem Wurzeldämon, Hauptquest Kapitel 3",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.46",
- "apk_groesse": 27789247,
- "apk_neu": "Tagesauftrag: Tagesbotin Tilda in Portheim und im Knappenlager, 10 Aufgaben am Tag, Serie mit Belohnungen, Tagessegen +25 % Erfahrung, 6 neue Erfolge"
+ "apk_version": "0.47",
+ "apk_groesse": 27842568,
+ "apk_neu": "Das Kernland: Linux-Lehrer in Wurzelheim, Dämonenschacht mit dem Wurzeldämon, Hauptquest Kapitel 3"
 }
