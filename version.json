@@ -1,12 +1,12 @@
 {
- "version": "0.50",
+ "version": "0.51",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 6574720,
- "sha256": "1f790abfead25a8f3a838d8badf47642f999bbcf0ea8054e8489f08b81b9535f",
- "neu": "Schneller laden: Start und Kartenwechsel viel kürzer (fertig gemalte Bilder liegen bei); eigene Sprites möglich.",
+ "groesse": 6659376,
+ "sha256": "5ce7bf3da8e98e61c7afe2b9aaf56abddbd049bd07005990184e6a1f169aa339",
+ "neu": "Versteckter Söldner im Wald der Netzmark (Prüfung über Strom, besondere Waffe), 2 neue Erfolge; Musik in der privaten Fassung.",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.50",
- "apk_groesse": 32776441,
- "apk_neu": "Schneller laden: Start und Kartenwechsel viel kürzer (fertig gemalte Bilder liegen bei); eigene Sprites möglich."
+ "apk_version": "0.51",
+ "apk_groesse": 32839147,
+ "apk_neu": "Versteckter Söldner im Wald der Netzmark (Prüfung über Strom, besondere Waffe), 2 neue Erfolge; Musik in der privaten Fassung."
 }
