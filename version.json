@@ -1,12 +1,12 @@
 {
- "version": "0.43",
+ "version": "0.44",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1448132,
- "sha256": "9bfcf31f89b7607b4bac3fa693f4bfa09adb345b5866d040c5ec65a16c16c7ce",
- "neu": "Hohe Häuser mit Obergeschossen, Durchsicht hinter Häusern, große Zelte",
+ "groesse": 1463204,
+ "sha256": "061ba2ba22b4ddad893a6b35e2de4b844e3ba764171bcb348f16012f0257fa8a",
+ "neu": "Die Südmark: größere Weltkarte, vier neue Orte (Kesselbach, Leuchtturm, Ordensruine, Steinkreis)",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.43",
- "apk_groesse": 27731903,
- "apk_neu": "Hohe Häuser mit Obergeschossen, Durchsicht hinter Häusern, große Zelte"
+ "apk_version": "0.44",
+ "apk_groesse": 27748287,
+ "apk_neu": "Die Südmark: größere Weltkarte, vier neue Orte (Kesselbach, Leuchtturm, Ordensruine, Steinkreis)"
 }
