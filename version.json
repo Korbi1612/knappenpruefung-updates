@@ -1,14 +1,14 @@
 {
- "version": "0.54",
+ "version": "0.55",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 6528912,
- "sha256": "96435d9e4e857365d8e7cc79add32ccf02c409ffd2ca3d4b9422e8802b6cf2e3",
- "neu": "Stadtmusik läuft jetzt auch in den Häusern von Portheim.",
+ "groesse": 6499476,
+ "sha256": "3cb8783ccc83cc1c60472ade5dcd64b96d2e52e6d6fcf02a1dd7e892cec25464",
+ "neu": "Schneller (vor allem auf dem Handy), Absturz beim Beenden behoben.",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.54",
- "apk_groesse": 32708702,
- "apk_neu": "Stadtmusik läuft jetzt auch in den Häusern von Portheim.",
+ "apk_version": "0.55",
+ "apk_groesse": 32676077,
+ "apk_neu": "Schneller (vor allem auf dem Handy), Absturz beim Beenden behoben.",
  "musik": [
   {
    "name": "ahead_on_our_way",
