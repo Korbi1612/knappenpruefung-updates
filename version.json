@@ -1,12 +1,12 @@
 {
- "version": "0.47",
+ "version": "0.48",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1583040,
- "sha256": "4932a15cd8319020fb98007e6795b3e537290d8458fda205a5d5c620fa83de02",
- "neu": "Das Kernland: Linux-Lehrer in Wurzelheim, Dämonenschacht mit dem Wurzeldämon, Hauptquest Kapitel 3",
+ "groesse": 1679532,
+ "sha256": "83cc688f5eb72883345a4c94fd0a7a83cba4c960d918ab9f5481543f371b2757",
+ "neu": "Voltheim: Schaltpläne, fünf Elektro-Lehrer in Kupferhain, Sturmwerk mit dem Lichtbogenwyrm, Hauptquest Kapitel 4",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.47",
- "apk_groesse": 27842568,
- "apk_neu": "Das Kernland: Linux-Lehrer in Wurzelheim, Dämonenschacht mit dem Wurzeldämon, Hauptquest Kapitel 3"
+ "apk_version": "0.48",
+ "apk_groesse": 27912273,
+ "apk_neu": "Voltheim: Schaltpläne, fünf Elektro-Lehrer in Kupferhain, Sturmwerk mit dem Lichtbogenwyrm, Hauptquest Kapitel 4"
 }
