@@ -1,12 +1,12 @@
 {
- "version": "0.38",
+ "version": "0.39",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1370752,
- "sha256": "e0bb8632d06df730169ceb74130c8f863fe8d4f776cd3ca00f1004875926d1d1",
- "neu": "Handelskontor Teil 2: Projektmanagement (Netzplan, Gantt), Betrieb/Service, Großes Kontorexamen",
+ "groesse": 1376852,
+ "sha256": "c35c8450194e8c163e2deb3a66286653a8637d9c7a2f4bcc20015a6fb01b62a6",
+ "neu": "Waffen vergleichen im Laden und im Ausrüstungsmenü",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.38",
- "apk_groesse": 27674406,
- "apk_neu": "Handelskontor Teil 2: Projektmanagement (Netzplan, Gantt), Betrieb/Service, Großes Kontorexamen"
+ "apk_version": "0.39",
+ "apk_groesse": 27682751,
+ "apk_neu": "Waffen vergleichen im Laden und im Ausrüstungsmenü"
 }
