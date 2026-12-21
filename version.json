@@ -1,8 +1,12 @@
 {
- "version": "0.32",
+ "version": "0.33",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 915696,
- "sha256": "ecf40b5a8c96b87ca3a45358d85c5309da9a31a62946421621d7402736617a2a",
- "neu": "Neu: das Tafelhaus in Portheim – SQL lernen bei sieben Tafelhütern, Prüfungen und Großes Examen."
+ "groesse": 1192824,
+ "sha256": "d5fffbd559d44b1896905cc22ee95f9dde138d91e79e0b9dac3815117c0b89bb",
+ "neu": "Neu: 32 Erfolge, Abspann „Mitwirkende“, Android-Version mit Touch-Steuerung und Mac als richtige App.",
+ "apk": "PekketTrejser.apk",
+ "apk_version": "0.33",
+ "apk_groesse": 27559349,
+ "apk_neu": "Neu: 32 Erfolge, Abspann „Mitwirkende“, Android-Version mit Touch-Steuerung und Mac als richtige App."
 }
