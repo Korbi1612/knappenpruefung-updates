@@ -1,12 +1,12 @@
 {
- "version": "0.39",
+ "version": "0.40",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1376852,
- "sha256": "c35c8450194e8c163e2deb3a66286653a8637d9c7a2f4bcc20015a6fb01b62a6",
- "neu": "Waffen vergleichen im Laden und im Ausrüstungsmenü",
+ "groesse": 1419140,
+ "sha256": "96c78ecf4049102960dc6e4011cbc4feade09aeb84b321cf6a4297998b5d15b2",
+ "neu": "Tüftlerwerkstatt: IT-Grundlagen (Hardware, Speicher, Software), 67 neue Fragen",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.39",
- "apk_groesse": 27682751,
- "apk_neu": "Waffen vergleichen im Laden und im Ausrüstungsmenü"
+ "apk_version": "0.40",
+ "apk_groesse": 27707327,
+ "apk_neu": "Tüftlerwerkstatt: IT-Grundlagen (Hardware, Speicher, Software), 67 neue Fragen"
 }
