@@ -1,12 +1,12 @@
 {
- "version": "0.34",
+ "version": "0.35",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1237344,
- "sha256": "d53a65681c81efc9cb0e1a08f641b96261ce84be510beea771c2bf297a8fa107",
- "neu": "Controller (Xbox, PlayStation, Switch), ER-Diagramme im Tafelhaus, sichtbare Plattenrüstung, Touch-Knöpfe verdecken nichts mehr",
+ "groesse": 1275056,
+ "sha256": "2824bad754bf5108f79dedeb0ea606b2bad5f638940b5ab9edd41cd9c1337965",
+ "neu": "Strukturierte Verkabelung: Seilermeisterin Gerlinde mit Plänen, 31 neue Fragen, Verteilerrätsel",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.34",
- "apk_groesse": 27592411,
- "apk_neu": "Controller (Xbox, PlayStation, Switch), ER-Diagramme im Tafelhaus, sichtbare Plattenrüstung, Touch-Knöpfe verdecken nichts mehr"
+ "apk_version": "0.35",
+ "apk_groesse": 27621083,
+ "apk_neu": "Strukturierte Verkabelung: Seilermeisterin Gerlinde mit Plänen, 31 neue Fragen, Verteilerrätsel"
 }
