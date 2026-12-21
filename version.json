@@ -1,12 +1,69 @@
 {
- "version": "0.51",
+ "version": "0.52",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 6608108,
- "sha256": "fd6dcf080436ec9bce900cbd82ff56ad2faf0d1deded80629d2e9758239d03c3",
- "neu": "Versteckter Söldner im Wald der Netzmark (Prüfung über Strom, besondere Waffe), neue Heldenbilder, 2 neue Erfolge.",
+ "groesse": 6584440,
+ "sha256": "278e42d02ba4a65bf5faab3e62eed5f191c60a02cef7f9838493712df8531bd9",
+ "neu": "Musik kommt jetzt per Update (auf Geräten mit privater Fassung ab 0.52), neue Figuren vom Marktplatz.",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.51",
- "apk_groesse": 32790023,
- "apk_neu": "Versteckter Söldner im Wald der Netzmark (Prüfung über Strom, besondere Waffe), neue Heldenbilder, 2 neue Erfolge."
+ "apk_version": "0.52",
+ "apk_groesse": 32765447,
+ "apk_neu": "Musik kommt jetzt per Update (auf Geräten mit privater Fassung ab 0.52), neue Figuren vom Marktplatz.",
+ "musik": [
+  {
+   "name": "barret",
+   "groesse": 2708887,
+   "sha256": "b90328dc7c066189e0f330e0e3be4306eba98d7c8165dde8815c5ef474f68af8"
+  },
+  {
+   "name": "battle",
+   "groesse": 1529724,
+   "sha256": "1566bd4f360bdb66ac4fe217543d2dac3967642f9cc090887c549101af0f470a"
+  },
+  {
+   "name": "costa_del_sol",
+   "groesse": 2951954,
+   "sha256": "2ddb13a987bf968901d126d364ca8b8aa2a3136378920fc45bf552c52d912b9a"
+  },
+  {
+   "name": "don_of_the_slums",
+   "groesse": 1734892,
+   "sha256": "d94de1d6882a4cc859b14690a912c48e220b1d50770d82ef5839e3ee05b40215"
+  },
+  {
+   "name": "fighting",
+   "groesse": 2191463,
+   "sha256": "354fb3cecf812efc700818b99308fba16c6dd80d316a0a7da70d8f511834983c"
+  },
+  {
+   "name": "jenova",
+   "groesse": 3636494,
+   "sha256": "2c4aa76d33bec735128bff4570d20c59d5dd402d9a6e90adc25e51973464d607"
+  },
+  {
+   "name": "main_theme",
+   "groesse": 5060107,
+   "sha256": "372cedabc8867020f371782a144087e3a0db9948e8a980da90ed50559df506c7"
+  },
+  {
+   "name": "oppressed_people",
+   "groesse": 2121056,
+   "sha256": "23177886201a876be9f69b1da8d2bf2a086a68a1481dbbe5685e1503f0546200"
+  },
+  {
+   "name": "rotting_pizza",
+   "groesse": 3213214,
+   "sha256": "4dbc1d6bb5addfe7791dfb024419f4203d06a707ac8e8ed1c55148a0b4afbf8d"
+  },
+  {
+   "name": "tifa",
+   "groesse": 4243382,
+   "sha256": "4cc8180f0aa387b97013eeb0fef601c1187c59b6b40530afbc234e7df8cf70c0"
+  },
+  {
+   "name": "victory",
+   "groesse": 1032701,
+   "sha256": "dd4b0274eb062bd09260102d6656a1ad98f3dc2a9681233329c2c81bad9f9327"
+  }
+ ]
 }
