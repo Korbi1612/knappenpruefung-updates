@@ -1,12 +1,12 @@
 {
- "version": "0.33.1",
+ "version": "0.34",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1192984,
- "sha256": "b18b6a7bca6ee89b22c2cff7ec43beb6c7394e37731a91db2834c7c992b4a1fc",
- "neu": "Die Taste M öffnet jetzt die Karte, das Hauptmenü liegt auf Tab.",
+ "groesse": 1237344,
+ "sha256": "d53a65681c81efc9cb0e1a08f641b96261ce84be510beea771c2bf297a8fa107",
+ "neu": "Controller (Xbox, PlayStation, Switch), ER-Diagramme im Tafelhaus, sichtbare Plattenrüstung, Touch-Knöpfe verdecken nichts mehr",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.33.1",
- "apk_groesse": 27559349,
- "apk_neu": "Die Taste M öffnet jetzt die Karte, das Hauptmenü liegt auf Tab."
+ "apk_version": "0.34",
+ "apk_groesse": 27592411,
+ "apk_neu": "Controller (Xbox, PlayStation, Switch), ER-Diagramme im Tafelhaus, sichtbare Plattenrüstung, Touch-Knöpfe verdecken nichts mehr"
 }
