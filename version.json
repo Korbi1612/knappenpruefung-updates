@@ -1,12 +1,12 @@
 {
- "version": "0.33",
+ "version": "0.33.1",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1192824,
- "sha256": "d5fffbd559d44b1896905cc22ee95f9dde138d91e79e0b9dac3815117c0b89bb",
- "neu": "Neu: 32 Erfolge, Abspann „Mitwirkende“, Android-Version mit Touch-Steuerung und Mac als richtige App.",
+ "groesse": 1192984,
+ "sha256": "b18b6a7bca6ee89b22c2cff7ec43beb6c7394e37731a91db2834c7c992b4a1fc",
+ "neu": "Die Taste M öffnet jetzt die Karte, das Hauptmenü liegt auf Tab.",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.33",
+ "apk_version": "0.33.1",
  "apk_groesse": 27559349,
- "apk_neu": "Neu: 32 Erfolge, Abspann „Mitwirkende“, Android-Version mit Touch-Steuerung und Mac als richtige App."
+ "apk_neu": "Die Taste M öffnet jetzt die Karte, das Hauptmenü liegt auf Tab."
 }
