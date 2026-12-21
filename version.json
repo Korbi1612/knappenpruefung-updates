@@ -1,12 +1,12 @@
 {
- "version": "0.36",
+ "version": "0.37",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1294576,
- "sha256": "cb226b8687cf8cdad3afb96a32c60e84c59369c2d7e38dc82a58fa3fa2a37e5c",
- "neu": "Übertragungsarten: Herold Wendelin erklärt Simplex/Duplex und Unicast/Multicast/Broadcast/Anycast, 26 neue Fragen, Botenprobe",
+ "groesse": 1334784,
+ "sha256": "fedae31224542e3dd4cad1337a425c9aef2ac234492759e11832a99b05e1561b",
+ "neu": "Handelskontor: Kalkulation, Kaufvertrag, Wirtschaftlichkeit (47 Fragen, Rechenaufgaben)",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.36",
- "apk_groesse": 27633371,
- "apk_neu": "Übertragungsarten: Herold Wendelin erklärt Simplex/Duplex und Unicast/Multicast/Broadcast/Anycast, 26 neue Fragen, Botenprobe"
+ "apk_version": "0.37",
+ "apk_groesse": 27658022,
+ "apk_neu": "Handelskontor: Kalkulation, Kaufvertrag, Wirtschaftlichkeit (47 Fragen, Rechenaufgaben)"
 }
