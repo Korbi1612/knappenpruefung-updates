@@ -1,12 +1,12 @@
 {
- "version": "0.40",
+ "version": "0.41",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1419140,
- "sha256": "96c78ecf4049102960dc6e4011cbc4feade09aeb84b321cf6a4297998b5d15b2",
- "neu": "Tüftlerwerkstatt: IT-Grundlagen (Hardware, Speicher, Software), 67 neue Fragen",
+ "groesse": 1427924,
+ "sha256": "ed0121e845334a35bb6790ce6de7fd2cb27ac59ffcb4ba0cbfac1dd7e4976b43",
+ "neu": "Knappenlager in der offenen Welt, leuchtende Wegsteine (Schnellreise), neue Leute und Truhen in der Netzmark",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.40",
- "apk_groesse": 27707327,
- "apk_neu": "Tüftlerwerkstatt: IT-Grundlagen (Hardware, Speicher, Software), 67 neue Fragen"
+ "apk_version": "0.41",
+ "apk_groesse": 27715519,
+ "apk_neu": "Knappenlager in der offenen Welt, leuchtende Wegsteine (Schnellreise), neue Leute und Truhen in der Netzmark"
 }
