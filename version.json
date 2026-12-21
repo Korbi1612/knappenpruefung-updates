@@ -1,12 +1,12 @@
 {
- "version": "0.37",
+ "version": "0.38",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 1334784,
- "sha256": "fedae31224542e3dd4cad1337a425c9aef2ac234492759e11832a99b05e1561b",
- "neu": "Handelskontor: Kalkulation, Kaufvertrag, Wirtschaftlichkeit (47 Fragen, Rechenaufgaben)",
+ "groesse": 1370752,
+ "sha256": "e0bb8632d06df730169ceb74130c8f863fe8d4f776cd3ca00f1004875926d1d1",
+ "neu": "Handelskontor Teil 2: Projektmanagement (Netzplan, Gantt), Betrieb/Service, Großes Kontorexamen",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.37",
- "apk_groesse": 27658022,
- "apk_neu": "Handelskontor: Kalkulation, Kaufvertrag, Wirtschaftlichkeit (47 Fragen, Rechenaufgaben)"
+ "apk_version": "0.38",
+ "apk_groesse": 27674406,
+ "apk_neu": "Handelskontor Teil 2: Projektmanagement (Netzplan, Gantt), Betrieb/Service, Großes Kontorexamen"
 }
