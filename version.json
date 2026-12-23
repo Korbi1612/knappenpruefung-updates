@@ -1,14 +1,14 @@
 {
- "version": "0.55",
+ "version": "0.62",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 6499476,
- "sha256": "3cb8783ccc83cc1c60472ade5dcd64b96d2e52e6d6fcf02a1dd7e892cec25464",
- "neu": "Schneller (vor allem auf dem Handy), Absturz beim Beenden behoben.",
+ "groesse": 8444112,
+ "sha256": "56c2e2b93ad32f4d38eac11175c8f67332e496e955d3ce33d08f6b47563d78ee",
+ "neu": "Neue Grafiken in allen Orten, neue Bewohner und Gegner, Serverfarm, Soundeffekte und Lernstand-Übersicht. Alte Spielstände laufen weiter.",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.55",
- "apk_groesse": 32676077,
- "apk_neu": "Schneller (vor allem auf dem Handy), Absturz beim Beenden behoben.",
+ "apk_version": "0.62",
+ "apk_groesse": 34881193,
+ "apk_neu": "Neue Grafiken in allen Orten, neue Bewohner und Gegner, Serverfarm, Soundeffekte und Lernstand-Übersicht. Alte Spielstände laufen weiter.",
  "musik": [
   {
    "name": "ahead_on_our_way",
@@ -34,6 +34,11 @@
    "name": "don_of_the_slums",
    "groesse": 1734892,
    "sha256": "d94de1d6882a4cc859b14690a912c48e220b1d50770d82ef5839e3ee05b40215"
+  },
+  {
+   "name": "farm_boy",
+   "groesse": 2327200,
+   "sha256": "332dd41c67ae10520cb50b1f42523894e59e9973b295f32ecb515787810923f0"
   },
   {
    "name": "feste",
@@ -69,6 +74,11 @@
    "name": "oppressed_people",
    "groesse": 2121056,
    "sha256": "23177886201a876be9f69b1da8d2bf2a086a68a1481dbbe5685e1503f0546200"
+  },
+  {
+   "name": "prelude",
+   "groesse": 4289595,
+   "sha256": "a42f8b5227a1fa59e364c7d21801668f6772bd3e940c4a38d86f6171fec740bf"
   },
   {
    "name": "rotting_pizza",
