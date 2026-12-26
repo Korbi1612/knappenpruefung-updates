@@ -1,14 +1,14 @@
 {
- "version": "0.62",
+ "version": "0.65",
  "godot": "4.7.2",
  "datei": "Knappenpruefung.pck",
- "groesse": 8444112,
- "sha256": "56c2e2b93ad32f4d38eac11175c8f67332e496e955d3ce33d08f6b47563d78ee",
- "neu": "Neue Grafiken in allen Orten, neue Bewohner und Gegner, Serverfarm, Soundeffekte und Lernstand-Übersicht. Alte Spielstände laufen weiter.",
+ "groesse": 9997284,
+ "sha256": "c97d7aaf9738c7b947e19d8d01d33d684a4d1643c2caaa892e36f256be4e451c",
+ "neu": "Neue Bossbilder mit Angriffsposen, acht Kampfkulissen, 62 Item-Symbole, Arena mit Tribünen, Grafikprofile für schwache Geräte, bessere Touch-Steuerung und stärkere, fairere Bosse. Alte Spielstände laufen weiter.",
  "apk": "PekketTrejser.apk",
- "apk_version": "0.62",
- "apk_groesse": 34881193,
- "apk_neu": "Neue Grafiken in allen Orten, neue Bewohner und Gegner, Serverfarm, Soundeffekte und Lernstand-Übersicht. Alte Spielstände laufen weiter.",
+ "apk_version": "0.65",
+ "apk_groesse": 36495237,
+ "apk_neu": "Neue Bossbilder mit Angriffsposen, acht Kampfkulissen, 62 Item-Symbole, Arena mit Tribünen, Grafikprofile für schwache Geräte, bessere Touch-Steuerung und stärkere, fairere Bosse. Alte Spielstände laufen weiter.",
  "musik": [
   {
    "name": "ahead_on_our_way",
